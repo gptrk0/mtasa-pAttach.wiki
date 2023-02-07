@@ -9,7 +9,7 @@ bool attach(element Element, element Ped, int/string Bone [, float xPosOffset = 
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | The element which you want to attach. (Except: player)                                                        |
 | **Ped**            | The ped or player which you want to attach element to.                                                        |
-| **Bone**           | The number (or name what you can find below) of the ped or player's bone which you want to attach element to. |
+| **Bone**           | The ID (or name) of the ped or player's bone which you want to attach element to. |
 
 | Optional arguments | Description            |
 | :----------------- | :--------------------- |
@@ -143,7 +143,7 @@ bool setDetails(element Element [, element Ped = currentPed, int/string Bone = c
 | Optional arguments | Description                                                                                                   |
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Ped**            | New ped or player which you want to attach element to.                                                        |
-| **Bone**           | New number (or name what you can find below) of the ped or player's bone which you want to attach element to. |
+| **Bone**           | New ID (or name) of the ped or player's bone which you want to attach element to. |
 | **xPosOffset**     | New X position offset.                                                                                        |
 | **yPosOffset**     | New Y position offset.                                                                                        |
 | **zPosOffset**     | New Z position offset.                                                                                        |
@@ -196,7 +196,7 @@ bool setBone(element Element, int/string Bone)
 | Required arguments | Description                                                                                                   |
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | Element which you want to update.                                                                             |
-| **Bone**           | The number (or name what you can find below) of the ped or player's bone which you want to attach element to. |
+| **Bone**           | The ID (or name) of the ped or player's bone which you want to attach element to. |
 
 **Returns:** Returns **true** if bone was successfully changed, **false** otherwise.
 
