@@ -1,5 +1,4 @@
-# Bone IDs and Names
-\- You can use the default bone IDs, or the bone-names which makes it easier to use.
+\- You can use the default bone IDs, or the bone-names.
 
 | Bone ID | Bone Name                    | Description                                                                                     |
 | :-----: | :--------------------------- | :---------------------------------------------------------------------------------------------- |
