@@ -9,7 +9,7 @@ bool attach(element Element, element Ped, int/string Bone [, float xPosOffset = 
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | The element which you want to attach. (Except: player)                                                        |
 | **Ped**            | The ped or player which you want to attach element to.                                                        |
-| **Bone**           | The ID (or name) of the ped or player's bone which you want to attach element to. |
+| **Bone**           | The ID (or name) of the ped or player's bone which you want to attach element to.                             |
 
 | Optional arguments | Description            |
 | :----------------- | :--------------------- |
@@ -96,17 +96,33 @@ bool setRotationOffset(element Element [, float xRotOffset = 0, float yRotOffset
 
 ***
 
-# **invisibleAll**
-\- This function make visible or invisible every attached elements on ped or player.
+# **setVisible**
+\- This function make visible or invisible an attached element on ped or player.
 
 ```
-bool invisibleAll(element Element, bool State)
+bool setVisible(element Element, bool State)
 ```
 
 | Required arguments | Description                                             |
 | :----------------- | :------------------------------------------------------ |
 | **Element**        | Element which you want to make visible or invisible.    |
 | **State**          | Visibility status. (true = invisible / false = visible) |
+
+**Returns:** Returns **true** if visibility was successfully changed, **false** otherwise.
+
+***
+
+# **setVisibleAll**
+\- This function make visible or invisible every attached elements on ped or player.
+
+```
+bool setVisibleAll(element Ped, bool State)
+```
+
+| Required arguments | Description                                                                            |
+| :----------------- | :------------------------------------------------------------------------------------- |
+| **Ped**            | The ped or player on which you want to change the visibility of all attached elements. |
+| **State**          | Visibility status. (true = invisible / false = visible)                                |
 
 **Returns:** Returns **true** if visibility was successfully changed, **false** otherwise.
 
