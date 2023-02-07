@@ -182,7 +182,7 @@ table getDetails(element Element)
 | :----------------- | :------------------------------- |
 | **Element**        | Element which you want to check. |
 
-**Returns:** Returns **table** with details **_(value order same as attach function's parameters, starts from Ped)_** if element exists and attached, **false** otherwise.
+**Returns:** Returns **table** with details **_(value order same as attach function's parameters)_** if element exists and attached, **false** otherwise.
 
 ***
 
