@@ -1,4 +1,4 @@
-## **attach**
+# **attach**
 \- This function attaches an element to the bone of the ped or player.
 
 ```
@@ -22,7 +22,9 @@ bool attach(element Element, element Ped, int/string Bone [, float xPosOffset = 
 
 **Returns:** Returns **true** if element was successfully attached, **false** otherwise.
 
-## **detach**
+***
+
+# **detach**
 \- This function detaches an element from the bone of the ped or player.
 
 ```
@@ -35,8 +37,9 @@ bool detach(element Element)
 
 **Returns:** Returns **true** if element was successfully detached, **false** otherwise.
 
+***
 
-## **detachAll**
+# **detachAll**
 \- This function detaches every elements from the bone of the ped or player.
 
 ```
@@ -49,8 +52,9 @@ bool detachAll(element Ped)
 
 **Returns:** Returns **true** if elements was successfully detached, **false** otherwise.
 
+***
 
-## **setPositionOffset**
+# **setPositionOffset**
 \- This function changes position offset of attached element.
 
 ```
@@ -69,8 +73,9 @@ bool setPositionOffset(element Element [, float xPosOffset = 0, float yPosOffset
 
 **Returns:** Returns true if offset was successfully changed, false otherwise. (only on client side)
 
+***
 
-## **setRotationOffset**
+# **setRotationOffset**
 \- This function changes rotation offset of attached element.
 
 ```
@@ -89,8 +94,9 @@ bool setRotationOffset(element Element [, float xRotOffset = 0, float yRotOffset
 
 **Returns:** Returns **true** if offset was successfully changed, **false** otherwise.
 
+***
 
-## **invisibleAll**
+# **invisibleAll**
 \- This function make visible or invisible every attached elements on ped or player.
 
 ```
@@ -104,8 +110,9 @@ bool invisibleAll(element Element, bool State)
 
 **Returns:** Returns **true** if visibility was successfully changed, **false** otherwise.
 
+***
 
-## **isAttached**
+# **isAttached**
 \- This function check is element already attached or not.
 
 ```
@@ -118,8 +125,9 @@ bool isAttached(element Element)
 
 **Returns:** Returns **true** if element is already attached, **false** otherwise.
 
+***
 
-## **setDetails**
+# **setDetails**
 \- This function set details of attached element.
 
 ```
@@ -130,7 +138,8 @@ bool setDetails(element Element [, element Ped = currentPed, int/string Bone = c
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | The element which you want to update.                                                                         |
 
-*NOTE: Use 'false' if you don't want to modify the current value.*
+> NOTE: Use 'false' if you don't want to modify the current value.
+
 | Optional arguments | Description                                                                                                   |
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Ped**            | New ped or player which you want to attach element to.                                                        |
@@ -144,8 +153,9 @@ bool setDetails(element Element [, element Ped = currentPed, int/string Bone = c
 
 **Returns:** Returns **true** if details was successfully changed, **false** otherwise.
 
+***
 
-## **getDetails**
+# **getDetails**
 \- This function gets details of attached element.
 
 ```
@@ -158,8 +168,9 @@ table getDetails(element Element)
 
 **Returns:** Returns **table** with details **_(value order same as attach function's parameters, starts from Ped)_** if element exists and attached, **false** otherwise.
 
+***
 
-## **setPed**
+# **setPed**
 \- This function set ped or player which you want to attach element to.
 
 ```
@@ -173,8 +184,9 @@ bool setPed(element Element, element Ped)
 
 **Returns:** Returns **true** if ped was successfully changed, **false** otherwise.
 
+***
 
-## **setBone**
+# **setBone**
 \- This function set bone which you want to attach element to.
 
 ```
@@ -188,8 +200,9 @@ bool setBone(element Element, int/string Bone)
 
 **Returns:** Returns **true** if bone was successfully changed, **false** otherwise.
 
+***
 
-## **getAttacheds**
+# **getAttacheds**
 \- This function get attached elements which is attached to ped or player.
 
 ```
