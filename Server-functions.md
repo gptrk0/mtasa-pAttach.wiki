@@ -230,3 +230,34 @@ table getAttacheds(element Ped)
 | **Ped**            | The ped or player to which the elements are attached. |
 
 **Returns:** Returns a **table** with all the elements attached to the specified ped or player, **false** otherwise.
+
+***
+
+# **setConfigOption**
+\- This function overrides a default config option, it will be synchronized for all players.
+
+```
+bool setConfigOption(string Name, bool Value)
+```
+
+| Required arguments | Description                                                                                        |
+| :----------------- | :------------------------------------------------------------------------------------------------- |
+| **Name**           | The name of the [config option](https://github.com/Patrick2562/mtasa-pAttach/wiki/Config-options). |
+| **Value**          | The new value of the option.                                                                       |
+
+**Returns:** not reliable (**true** if the event trigger to all players has been sent, **false** if invalid arguments were specified.)
+
+***
+
+# **getConfigOption**
+\- This function returns the current value of the config option.
+
+```
+bool getConfigOption(string Name)
+```
+
+| Required arguments | Description                                                                                        |
+| :----------------- | :------------------------------------------------------------------------------------------------- |
+| **Name**           | The name of the [config option](https://github.com/Patrick2562/mtasa-pAttach/wiki/Config-options). |
+
+**Returns:** current value of the config option.
