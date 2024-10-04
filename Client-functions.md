@@ -9,7 +9,7 @@ bool attach(element Element, element Ped, int/string Bone [, float xPosOffset = 
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | The element which you want to attach. (Except: player)                                                        |
 | **Ped**            | The ped or player which you want to attach element to.                                                        |
-| **Bone**           | The [ID or name](https://github.com/Patrick2562/mtasa-pAttach/wiki/Bone-IDs-and-names) of the ped or player's bone which you want to attach element to.                             |
+| **Bone**           | The [ID or name](https://github.com/Patrick2562/mtasa-pAttach/wiki/Bone-IDs-and-names) of the ped or player's bone which you want to attach element to. |
 
 | Optional arguments | Description            |
 | :----------------- | :--------------------- |
@@ -212,7 +212,7 @@ bool setBone(element Element, int/string Bone)
 | Required arguments | Description                                                                                                   |
 | :----------------- | :------------------------------------------------------------------------------------------------------------ |
 | **Element**        | Element which you want to update.                                                                             |
-| **Bone**           | The ID (or name) of the ped or player's bone which you want to attach element to. |
+| **Bone**           | The [ID or name](https://github.com/Patrick2562/mtasa-pAttach/wiki/Bone-IDs-and-names) of the ped or player's bone which you want to attach element to. |
 
 **Returns:** Returns **true** if bone was successfully changed, **false** otherwise.
 
