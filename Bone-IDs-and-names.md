@@ -1,4 +1,4 @@
-## You can use the default bone IDs or the bone names.
+You can use the default bone IDs or the bone names.
 
 | Bone ID | Bone Name                    | Description                                                                                     |
 | :-----: | :--------------------------- | :---------------------------------------------------------------------------------------------- |
